@@ -1,0 +1,146 @@
+:root {
+  --font: 'Onest', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'EB Garamond', Georgia, serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* Light Mode (Default — warm bone / stone) */
+  --html-bg: #1A1818;
+  --background: #E8E4E0;
+  --hero-bg: radial-gradient(120% 90% at 62% 30%, #EEEAE6 0%, #E8E4E0 48%, #D8CDCA 100%);
+  --foreground: #1A1818;
+  --fg-rgb: 26, 24, 24;
+  --muted: #6F6363;
+  --subtle: #9E9191;
+  --accent: #6B5C5C;
+  --accent-from: #C4B0B0;
+  --accent-to: #6B5C5C;
+  --line: #D5CDCA;
+  --surface: #DED8D4;
+  --surface-2: #D3CBC8;
+  --panel: #F0ECE9;
+
+  --btn-bg: #1A1818;
+  --btn-fg: #E8E4E0;
+  --btn-badge-bg: #E8E4E0;
+  --btn-badge-fg: #1A1818;
+  --btn-ghost-border: rgba(26, 24, 24, 0.16);
+  --btn-ghost-hover: rgba(26, 24, 24, 0.06);
+
+  --chip-bg: rgba(242, 238, 235, 0.6);
+  --chip-bg-hover: rgba(242, 238, 235, 0.9);
+  --chip-line: rgba(160, 144, 144, 0.42);
+
+  /* Doors architectural tokens */
+  --wall-hi: #EAE5E1;
+  --wall: #DAD4CF;
+  --wall-low: #CFC8C2;
+  --casing: #F4F1EE;
+  --casing-edge: #D7D0CB;
+  --base: #ECE8E4;
+  --floor: #C4B09A;
+  --floor-2: #AA9580;
+
+  /* Story paper section */
+  --story-bg:
+    repeating-linear-gradient(
+      42deg,
+      rgba(26, 24, 24, 0.022) 0 1px,
+      transparent 1px 12px
+    ),
+    linear-gradient(176deg, #FBF9F7 0%, #F7F4F1 54%, #F3EFEB 100%);
+  --story-ink: #1A1818;
+  --story-dim: rgba(26, 24, 24, 0.34);
+  --story-line: rgba(26, 24, 24, 0.14);
+  --story-date: #6B4F4F;
+  --story-dial: rgba(26, 24, 24, 0.075);
+  --story-wash-a: 0.24;
+  --sage: #7FB069;
+  --sage-bright: #8FBF7A;
+
+  /* Footer */
+  --sf-bg: #1A1818;
+  --sf-fg: #E8E4E0;
+  --sf-muted: rgba(232, 228, 224, 0.44);
+  --sf-body: rgba(232, 228, 224, 0.72);
+  --sf-line: rgba(232, 228, 224, 0.12);
+
+  /* Layout */
+  --container-shell: 88rem;
+  --gut: 1.5rem;
+  --gut-lg: 5rem;
+  --hdr-h: 5.25rem;
+  --radius-section: 2rem;
+
+  /* Easing (matched to reference motion tokens) */
+  --e-line: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --e-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --e-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --e-snap: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-out: var(--e-spring);
+  --ease-spring: cubic-bezier(0.34, 1.36, 0.64, 1);
+}
+
+html[data-mode="dark"] {
+  --html-bg: #0F0E0E;
+  --background: #1A1818;
+  --hero-bg: radial-gradient(120% 90% at 62% 30%, #2A2525 0%, #1F1C1C 48%, #141212 100%);
+  --foreground: #E8E4E0;
+  --fg-rgb: 232, 228, 224;
+  --muted: #A99D9D;
+  --subtle: #786D6D;
+  --line: rgba(196, 176, 176, 0.16);
+  --surface: #252121;
+  --surface-2: #302A2A;
+  --panel: #221F1F;
+
+  --btn-bg: #E8E4E0;
+  --btn-fg: #1A1818;
+  --btn-badge-bg: #1A1818;
+  --btn-badge-fg: #E8E4E0;
+  --btn-ghost-border: rgba(232, 228, 224, 0.22);
+  --btn-ghost-hover: rgba(232, 228, 224, 0.08);
+
+  --chip-bg: rgba(38, 34, 34, 0.62);
+  --chip-bg-hover: rgba(54, 48, 48, 0.88);
+  --chip-line: rgba(232, 228, 224, 0.18);
+
+  /* Moody gallery wall in dark mode */
+  --wall-hi: #242020;
+  --wall: #1B1818;
+  --wall-low: #141212;
+  --casing: #2F2A2A;
+  --casing-edge: #131111;
+  --base: #262222;
+  --floor: #322A25;
+  --floor-2: #221C19;
+
+  /* Story dark dot grid */
+  --story-bg:
+    radial-gradient(rgba(232, 228, 224, 0.065) 1px, transparent 1.35px) 0 0 / 1.6rem 1.6rem,
+    linear-gradient(180deg, #171515 0%, #141212 100%);
+  --story-ink: #E8E4E0;
+  --story-dim: rgba(232, 228, 224, 0.28);
+  --story-line: rgba(232, 228, 224, 0.15);
+  --story-date: #D9C6C6;
+  --story-dial: rgba(232, 228, 224, 0.085);
+  --story-wash-a: 0.18;
+
+  --sf-bg: #0F0E0E;
+}
+
+/* Adaptive root rem scaling matching reference proportions */
+html {
+  font-size: 16px;
+}
+@media (max-width: 1920px) and (min-width: 1441px) {
+  html { font-size: clamp(15px, 0.833333vw, 17px); }
+}
+@media (max-width: 1440px) and (min-width: 1025px) {
+  html { font-size: clamp(13.5px, 1.111111vw, 16px); }
+}
+@media (max-width: 1024px) and (min-width: 641px) {
+  html { font-size: clamp(13.5px, 1.5625vw, 16px); }
+}
+@media (max-width: 640px) {
+  html { font-size: clamp(14px, 4.1vw, 16.5px); }
+}
